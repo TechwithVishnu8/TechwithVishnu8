@@ -26,7 +26,7 @@
 - ⚡ Fun fact **I Told My Computer I Needed a Break, and Now It Keeps Sending Me Beach Wallpapers!**
 
 - 🔐 Who Am I?
--     Hi 👋, I'm Vishnu Elaiyaraja! 🎓 Welcome to Vishnu Elaiyaraja GitHub Profile Page ! 🚀
+-     Hi 👋, I'm Vishnu E , Welcome to Vishnu Elaiyaraja GitHub Profile Page ! 🚀
 On this channel, Vishnu E brings you everything you need to elevate your life whether it's making money 💰, boosting personal growth 🌱, developing skills 🛠️, or reaching your career goals 🎯. We cover job search strategies 🧑‍💼, freelancing tips 💼, digital marketing 📈, coding 💻, and communication mastery 🗣️ all in one place.
 
 <h3 align="left">Connect with me:</h3>
@@ -49,12 +49,20 @@ On this channel, Vishnu E brings you everything you need to elevate your life wh
         <td>
             <a href="https://x.com/TechwithVishnu" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="vishnuelaiyaraja" width=60 height=60 /></a>
         </td>
-        <td>    
-         <a href="https://www.whatsapp.com/channel/0029Vb9v0RALSmbUnpfgQV2L" target="blank"><img align="center" src="https://whatsapp.com/channel/0029Vb9v0RALSmbUnpfgQV2L" alt="0029VamQps8EAKWJP5HmVh0T"  width=50 height=50  /></a>
-        </td>
         <td>
+  <a href="https://www.whatsapp.com/channel/0029Vb9v0RALSmbUnpfgQV2L" target="_blank">
+    <img align="center"
+         src="https://cdn.simpleicons.org/whatsapp/25D366"
+         alt="WhatsApp"
+         width="50"
+         height="50" />
+  </a>
+</td>
+
+<td>
   <a href="https://t.me/vishnu_elaiyaraja_ips" target="_blank">
-    <img src="https://t.me/Tech_with_Vishnu"
+    <img align="center"
+         src="https://cdn.simpleicons.org/telegram/26A5E4"
          alt="Telegram"
          width="50"
          height="50" />
