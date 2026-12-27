@@ -38,22 +38,22 @@ On this channel, Vishnu Elaiyaraja brings you everything you need to elevate you
           <a href="https://www.youtube.com/@VishnuElaiyaraja7" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="vishnuelaiyaraja7"  width=50 height=50  /></a>
         </td>
         <td>
-           <a href="https://instagram.com/vishnuelaiyaraja" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="vishnuelaiyaraja" width=60 height=60 /></a>
+           <a href="https://www.instagram.com/vishnu_elaiyaraja_ips?utm_source=qr&cnvx=c3c1cjVsMmd2dnpt" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="vishnuelaiyaraja" width=60 height=60 /></a>
         </td>
         <td>            
-           <a href="https://fb.com/vishnuelaiyaraja" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="vishnuelaiyaraja" width=60 height=60 /></a>
+           <a href="https://www.facebook.com/share/1FgNMfteEB/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="vishnuelaiyaraja" width=60 height=60 /></a>
         </td>        
         <td>
-            <a href="https://linkedin.com/in/vishnuelaiyaraja" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="vishnuelaiyaraja7" width=60 height=60 /></a>
+            <a href="https://www.linkedin.com/in/vishnuelaiyarajaips/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="vishnuelaiyaraja7" width=60 height=60 /></a>
         </td>        
         <td>
-            <a href="https://twitter.com/vishnuelaiyaraja" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="vishnuelaiyaraja" width=60 height=60 /></a>
+            <a href="https://x.com/VishnuElaiyraja" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="vishnuelaiyaraja" width=60 height=60 /></a>
         </td>
         <td>    
-         <a href="https://whatsapp.com/channel/0029VamQps8EAKWJP5HmVh0T" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/whatsapp.svg" alt="0029VamQps8EAKWJP5HmVh0T"  width=50 height=50  /></a>
+         <a href="https://www.whatsapp.com/channel/0029Vb9v0RALSmbUnpfgQV2L" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/whatsapp.svg" alt="0029VamQps8EAKWJP5HmVh0T"  width=50 height=50  /></a>
         </td>
         <td>    
-         <a href="https://t.me/VishnuElaiyaraja" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@v6/icons/telegram.svg" alt="VishnuElaiyaraja" width="50" height="50" />
+         <a href="https://t.me/vishnu_elaiyaraja_ips" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@v6/icons/telegram.svg" alt="VishnuElaiyaraja" width="50" height="50" />
 </a>
         </td>
     </tr>
