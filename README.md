@@ -15,8 +15,6 @@
 
 - 👨‍💻 All of my projects are available at [https://vishnuelaiyaraja.netlify.app/](https://vishnuelaiyaraja.netlify.app/)
 
-- 📝 I regularly write articles on [https://vishnuelaiyaraja.blogspot.com/](https://vishnuelaiyaraja.blogspot.com/)
-
 - 💬 Ask me about **Web Development / Digital Marketing**
 
 - 📫 How to reach me **https://vishnuelaiyaraja.netlify.app/**
