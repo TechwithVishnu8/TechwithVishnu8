@@ -21,13 +21,13 @@
 
 - 📫 How to reach me **https://vishnuelaiyaraja.netlify.app/**
 
-- 📄 Know about my experiences [https://www.linkedin.com/in/vishnuelaiyaraja7/](https://www.linkedin.com/in/vishnuelaiyaraja7/)
+- 📄 Know about my experiences [https://www.linkedin.com/in/techwithvishnu/](https://www.linkedin.com/in/techwithvishnu/)
 
 - ⚡ Fun fact **I Told My Computer I Needed a Break, and Now It Keeps Sending Me Beach Wallpapers!**
 
 - 🔐 Who Am I?
 -     Hi 👋, I'm Vishnu Elaiyaraja! 🎓 Welcome to Vishnu Elaiyaraja GitHub Profile Page ! 🚀
-On this channel, Vishnu Elaiyaraja brings you everything you need to elevate your life whether it's making money 💰, boosting personal growth 🌱, developing skills 🛠️, or reaching your career goals 🎯. We cover job search strategies 🧑‍💼, freelancing tips 💼, digital marketing 📈, coding 💻, and communication mastery 🗣️ all in one place.
+On this channel, Vishnu E brings you everything you need to elevate your life whether it's making money 💰, boosting personal growth 🌱, developing skills 🛠️, or reaching your career goals 🎯. We cover job search strategies 🧑‍💼, freelancing tips 💼, digital marketing 📈, coding 💻, and communication mastery 🗣️ all in one place.
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
@@ -38,23 +38,23 @@ On this channel, Vishnu Elaiyaraja brings you everything you need to elevate you
           <a href="https://www.youtube.com/@VishnuElaiyaraja7" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="vishnuelaiyaraja7"  width=50 height=50  /></a>
         </td>
         <td>
-           <a href="https://www.instagram.com/vishnu_elaiyaraja_ips?utm_source=qr&cnvx=c3c1cjVsMmd2dnpt" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="vishnuelaiyaraja" width=60 height=60 /></a>
+           <a href="https://www.instagram.com/tech_with_vishnu?utm_source=qr&jplx=c3c1cjVsMmd2dnpt" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="vishnuelaiyaraja" width=60 height=60 /></a>
         </td>
         <td>            
-           <a href="https://www.facebook.com/share/1FgNMfteEB/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="vishnuelaiyaraja" width=60 height=60 /></a>
+           <a href="https://www.facebook.com/share/1A8Ph4SUc1/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="vishnuelaiyaraja" width=60 height=60 /></a>
         </td>        
         <td>
-            <a href="https://www.linkedin.com/in/vishnuelaiyarajaips/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="vishnuelaiyaraja7" width=60 height=60 /></a>
+            <a href="https://www.linkedin.com/in/techwithvishnu/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="vishnuelaiyaraja7" width=60 height=60 /></a>
         </td>        
         <td>
-            <a href="https://x.com/VishnuElaiyraja" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="vishnuelaiyaraja" width=60 height=60 /></a>
+            <a href="https://x.com/TechwithVishnu" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="vishnuelaiyaraja" width=60 height=60 /></a>
         </td>
         <td>    
-         <a href="https://www.whatsapp.com/channel/0029Vb9v0RALSmbUnpfgQV2L" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/whatsapp.svg" alt="0029VamQps8EAKWJP5HmVh0T"  width=50 height=50  /></a>
+         <a href="https://www.whatsapp.com/channel/0029Vb9v0RALSmbUnpfgQV2L" target="blank"><img align="center" src="https://whatsapp.com/channel/0029Vb9v0RALSmbUnpfgQV2L" alt="0029VamQps8EAKWJP5HmVh0T"  width=50 height=50  /></a>
         </td>
         <td>
   <a href="https://t.me/vishnu_elaiyaraja_ips" target="_blank">
-    <img src="https://cdn.simpleicons.org/telegram/26A5E4"
+    <img src="https://t.me/Tech_with_Vishnu"
          alt="Telegram"
          width="50"
          height="50" />
