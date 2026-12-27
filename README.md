@@ -52,9 +52,14 @@ On this channel, Vishnu Elaiyaraja brings you everything you need to elevate you
         <td>    
          <a href="https://www.whatsapp.com/channel/0029Vb9v0RALSmbUnpfgQV2L" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/whatsapp.svg" alt="0029VamQps8EAKWJP5HmVh0T"  width=50 height=50  /></a>
         </td>
-        <td>    
-         <a href="https://t.me/vishnu_elaiyaraja_ips" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@v6/icons/telegram.svg" alt="VishnuElaiyaraja" width="50" height="50" />
-</a>
+        <td>
+  <a href="https://t.me/vishnu_elaiyaraja_ips" target="_blank">
+    <img src="https://cdn.simpleicons.org/telegram/26A5E4"
+         alt="Telegram"
+         width="50"
+         height="50" />
+  </a>
+</td>
         </td>
     </tr>
     <tr>
