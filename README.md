@@ -8,7 +8,7 @@
 </html>
 <img src="./Web development.gif" align="right" width=300>
 
-<h1 align="center">Hi 👋, I'm Vishnu Elaiyaraja</h1>
+<h1 align="center">Hi 👋, I'm Vishnu E</h1>
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=vishnuelaiyaraja&label=Profile%20views&color=0e75b6&style=flat" alt="vishnuelaiyaraja" /> </p>
 
 - 🌱 I’m currently learning **Full Stack Web Development / Digital Marketing**
