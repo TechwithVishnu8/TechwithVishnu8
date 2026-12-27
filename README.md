@@ -60,7 +60,7 @@ On this channel, Vishnu E brings you everything you need to elevate your life wh
 </td>
 
 <td>
-  <a href="https://t.me/vishnu_elaiyaraja_ips" target="_blank">
+  <a href="https://t.me/Tech_with_Vishnu" target="_blank">
     <img align="center"
          src="https://cdn.simpleicons.org/telegram/26A5E4"
          alt="Telegram"
