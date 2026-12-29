@@ -13,7 +13,7 @@
 
 - 🌱 I’m currently learning **Full Stack Web Development / Digital Marketing**
 
-- 👨‍💻 All of my projects are available at [https://vishnuelaiyaraja.netlify.app/](https://vishnuelaiyaraja.netlify.app/)
+- 👨‍💻 All of my projects are available at [(https://vishnue.netlify.app)](https://vishnue.netlify.app)
 
 - 💬 Ask me about **Web Development / Digital Marketing**
 
