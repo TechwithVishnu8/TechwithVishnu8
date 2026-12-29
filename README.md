@@ -17,7 +17,7 @@
 
 - 💬 Ask me about **Web Development / Digital Marketing**
 
-- 📫 How to reach me **https://vishnuelaiyaraja.netlify.app/**
+- 📫 How to reach me **https://vishnue.netlify.app/**
 
 - 📄 Know about my experiences [https://www.linkedin.com/in/techwithvishnu/](https://www.linkedin.com/in/techwithvishnu/)
 
