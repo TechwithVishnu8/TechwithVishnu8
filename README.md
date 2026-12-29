@@ -33,7 +33,7 @@ On this channel, Vishnu E brings you everything you need to elevate your life wh
 <table style="text-align: center;">
     <tr>
        <td>
-          <a href="https://www.youtube.com/@VishnuElaiyaraja7" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="vishnuelaiyaraja7"  width=50 height=50  /></a>
+          <a href="http://youtube.com/@TechwithVishnu8" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="vishnuelaiyaraja7"  width=50 height=50  /></a>
         </td>
         <td>
            <a href="https://www.instagram.com/tech_with_vishnu?utm_source=qr&jplx=c3c1cjVsMmd2dnpt" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="vishnuelaiyaraja" width=60 height=60 /></a>
